@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Settings — Movies Flix Admin</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body data-page="settings" data-title="Settings">
+<div class="admin-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main-area">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <form id="settingsForm">
+        <div class="panel">
+          <div class="panel-head"><h3>General</h3></div>
+          <div class="form-grid">
+            <div class="field"><label>Website Name</label><input type="text" id="sSiteName" maxlength="80"></div>
+            <div class="field"><label>Favicon URL</label><input type="text" id="sFavicon" maxlength="500"></div>
+            <div class="field full"><label>Website Description</label><textarea id="sSiteDescription" rows="2" maxlength="300"></textarea></div>
+            <div class="field full">
+              <label>Logo URL</label>
+              <input type="text" id="sLogo" maxlength="500" placeholder="/assets/logo.svg">
+              <p class="hint">Points to the Movies Flix logo file used across the site. Replace <code>/assets/logo.svg</code> in the project with your official logo file to update it everywhere.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>Contact</h3></div>
+          <div class="form-grid">
+            <div class="field"><label>WhatsApp Number</label><input type="text" id="sWhatsapp" maxlength="20" placeholder="01606291078"></div>
+            <div class="field"><label>Facebook Page URL</label><input type="text" id="sFacebook" maxlength="300"></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>Homepage</h3></div>
+          <div class="form-grid">
+            <div class="field full"><label>Hero Title</label><input type="text" id="sHeroTitle" maxlength="120"></div>
+            <div class="field full"><label>Hero Subtitle</label><textarea id="sHeroSubtitle" rows="2" maxlength="300"></textarea></div>
+            <div class="field full"><label>Promotional Text</label><input type="text" id="sPromoText" maxlength="150"></div>
+          </div>
+
+          <div class="switch-row"><span>Enable Countdown</span><label class="switch"><input type="checkbox" id="sCountdownEnabled"><span class="track"></span></label></div>
+          <div class="form-grid">
+            <div class="field"><label>Countdown Title</label><input type="text" id="sCountdownTitle" maxlength="80"></div>
+            <div class="field"><label>End Date &amp; Time</label><input type="datetime-local" id="sCountdownEnd"></div>
+            <div class="field full"><label>Expired Message</label><input type="text" id="sCountdownMessage" maxlength="200"></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>Reviews</h3></div>
+          <div class="switch-row"><span>Enable Reviews Section</span><label class="switch"><input type="checkbox" id="sReviewsEnabled" checked><span class="track"></span></label></div>
+          <div class="field"><label>External Review Website URL</label><input type="text" id="sExternalReviewUrl" maxlength="300"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head"><h3>Meta Pixel</h3></div>
+          <div class="switch-row"><span>Enable Meta Pixel</span><label class="switch"><input type="checkbox" id="sPixelEnabled"><span class="track"></span></label></div>
+          <div class="field"><label>Meta Pixel ID</label><input type="text" id="sPixelId" maxlength="40" placeholder="e.g. 1234567890123456"></div>
+        </div>
+
+        <button type="submit" class="btn btn-primary" id="saveSettingsBtn" style="padding:13px 30px;">Save All Settings</button>
+      </form>
+
+      <div class="panel" style="margin-top:24px;">
+        <div class="panel-head"><h3>Security — Change Admin Login</h3></div>
+        <form id="passwordForm">
+          <div class="form-grid">
+            <div class="field"><label>Current Password</label><input type="password" id="curPassword" required></div>
+            <div class="field"><label>New Username (optional)</label><input type="text" id="newUsername" placeholder="Leave blank to keep current username"></div>
+            <div class="field full"><label>New Password (optional)</label><input type="password" id="newPassword" minlength="4" placeholder="Leave blank to keep current password"></div>
+          </div>
+          <button type="submit" class="btn btn-ghost">Save Changes</button>
+        </form>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="/js/admin/shell.js"></script>
+<script src="/js/admin/common.js"></script>
+<script src="/js/admin/settings.js"></script>
+</body>
+</html>

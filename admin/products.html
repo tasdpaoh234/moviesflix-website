@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products — Movies Flix Admin</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body data-page="products" data-title="Products">
+<div class="admin-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main-area">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="panel">
+        <div class="panel-head">
+          <h3>All Products</h3>
+          <button class="btn btn-primary" id="addProductBtn">+ Add Product</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th></th><th>Name</th><th>Category</th><th>From</th><th>Validities</th><th>Flags</th><th>Status</th><th>Order</th><th></th></tr>
+            </thead>
+            <tbody id="productsBody"><tr class="empty-row"><td colspan="9">Loading…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- Add/Edit Product Modal -->
+<div class="modal-overlay" id="productModal">
+  <div class="modal-box" style="max-width:640px;">
+    <button class="modal-close" id="closeProductModal">×</button>
+    <h3 id="productModalTitle">Add Product</h3>
+    <form id="productForm">
+      <input type="hidden" id="pId">
+      <div class="form-grid">
+        <div class="field"><label>Product Name</label><input type="text" id="pName" required maxlength="100"></div>
+        <div class="field"><label>Category</label><input type="text" id="pCategory" required maxlength="60" placeholder="Streaming / Music / Combo"></div>
+        <div class="field full"><label>Image / Logo URL</label><input type="text" id="pImage" placeholder="/assets/products/netflix.svg"></div>
+        <div class="field full"><label>Short Description (shown on card)</label><textarea id="pDescription" rows="2" maxlength="300"></textarea></div>
+        <div class="field full"><label>Full Details</label><textarea id="pDetails" rows="3" maxlength="1000"></textarea></div>
+        <div class="field"><label>Custom Badge Text</label><input type="text" id="pBadge" maxlength="30" placeholder="Best Seller / Limited Offer"></div>
+        <div class="field"><label>Display Order</label><input type="number" id="pOrder" value="1"></div>
+      </div>
+
+      <div class="switch-row"><span>Popular</span><label class="switch"><input type="checkbox" id="pPopular"><span class="track"></span></label></div>
+      <div class="switch-row"><span>Featured</span><label class="switch"><input type="checkbox" id="pFeatured"><span class="track"></span></label></div>
+      <div class="switch-row"><span>Active (visible on website)</span><label class="switch"><input type="checkbox" id="pActive" checked><span class="track"></span></label></div>
+
+      <div class="field full" style="margin-top:10px;">
+        <label>Validity Options &amp; Pricing</label>
+        <div id="validityEditor"></div>
+        <button type="button" class="btn btn-ghost btn-sm" id="addValidityBtn" style="margin-top:6px;">+ Add Validity</button>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="width:100%;margin-top:18px;" id="saveProductBtn">Save Product</button>
+    </form>
+  </div>
+</div>
+
+<script src="/js/admin/shell.js"></script>
+<script src="/js/admin/common.js"></script>
+<script src="/js/admin/products.js"></script>
+</body>
+</html>

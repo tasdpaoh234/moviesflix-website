@@ -1,0 +1,15 @@
+{
+  "name": "movies-flix",
+  "version": "1.0.0",
+  "description": "Movies Flix — premium digital products storefront with an admin panel, deployed on Netlify (static frontend + Netlify Functions + Netlify Blobs).",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^7.4.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.38.0"
+  }
+}

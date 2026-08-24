@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — Movies Flix Admin</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body data-page="dashboard" data-title="Dashboard">
+<div class="admin-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main-area">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="stat-grid" id="statGrid">
+        <div class="card stat-card"><span class="stat-label">Total Products</span><span class="stat-value" id="statTotalProducts">—</span><span class="stat-sub" id="statActiveProducts"></span></div>
+        <div class="card stat-card"><span class="stat-label">Product Views</span><span class="stat-value" id="statViews">—</span><span class="stat-sub">All time</span></div>
+        <div class="card stat-card"><span class="stat-label">Order Now Clicks</span><span class="stat-value" id="statOrderClicks">—</span><span class="stat-sub" id="statConversion"></span></div>
+        <div class="card stat-card"><span class="stat-label">Pending Reviews</span><span class="stat-value" id="statPendingReviews">—</span><span class="stat-sub" id="statApprovedReviews"></span></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Top Products</h3><a href="/admin/analytics.html" class="btn btn-ghost btn-sm">Full Analytics</a></div>
+        <div class="chart-bar-wrap" id="topProductsChart"><p class="loader">Loading…</p></div>
+      </div>
+
+      <div class="form-grid">
+        <div class="panel">
+          <div class="panel-head"><h3>Most Popular Product</h3></div>
+          <p id="mostViewedText" style="color:var(--muted);font-size:14px;">Loading…</p>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h3>Most Ordered Product</h3></div>
+          <p id="mostOrderedText" style="color:var(--muted);font-size:14px;">Loading…</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Recent Order Intents</h3><a href="/admin/orders.html" class="btn btn-ghost btn-sm">View All Orders</a></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Product</th><th>Validity</th><th>Price</th><th>Status</th><th>When</th></tr></thead>
+            <tbody id="recentOrdersBody"><tr class="empty-row"><td colspan="5">Loading…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Coupon Overview</h3><a href="/admin/coupons.html" class="btn btn-ghost btn-sm">Manage Coupons</a></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Code</th><th>Discount</th><th>Used</th><th>Status</th></tr></thead>
+            <tbody id="couponOverviewBody"><tr class="empty-row"><td colspan="4">Loading…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="/js/admin/shell.js"></script>
+<script src="/js/admin/common.js"></script>
+<script src="/js/admin/dashboard.js"></script>
+</body>
+</html>

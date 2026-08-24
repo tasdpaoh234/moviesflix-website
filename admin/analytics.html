@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analytics — Movies Flix Admin</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body data-page="analytics" data-title="Analytics">
+<div class="admin-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main-area">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="stat-grid">
+        <div class="card stat-card"><span class="stat-label">Total Views</span><span class="stat-value" id="aTotalViews">—</span></div>
+        <div class="card stat-card"><span class="stat-label">Order Now Clicks</span><span class="stat-value" id="aTotalOrders">—</span></div>
+        <div class="card stat-card"><span class="stat-label">WhatsApp Clicks</span><span class="stat-value" id="aTotalWhatsapp">—</span></div>
+        <div class="card stat-card"><span class="stat-label">Conversion Rate</span><span class="stat-value" id="aConversion">—</span></div>
+      </div>
+
+      <div class="form-grid">
+        <div class="panel">
+          <div class="panel-head"><h3>Most Viewed Product</h3></div>
+          <p id="aMostViewed" style="color:var(--muted);font-size:14px;">Loading…</p>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h3>Most Ordered Product</h3></div>
+          <p id="aMostOrdered" style="color:var(--muted);font-size:14px;">Loading…</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Views by Product</h3></div>
+        <div class="chart-bar-wrap" id="viewsChart"><p class="loader">Loading…</p></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Order Clicks by Product</h3></div>
+        <div class="chart-bar-wrap" id="ordersChart"><p class="loader">Loading…</p></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Daily Activity (last 30 days)</h3></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Date</th><th>Views</th><th>Order Clicks</th><th>WhatsApp Clicks</th></tr></thead>
+            <tbody id="dailyBody"><tr class="empty-row"><td colspan="4">Loading…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Full Product Breakdown</h3></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Product</th><th>Views</th><th>Order Clicks</th><th>WhatsApp Clicks</th><th>Conversion</th></tr></thead>
+            <tbody id="productBreakdownBody"><tr class="empty-row"><td colspan="5">Loading…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="/js/admin/shell.js"></script>
+<script src="/js/admin/common.js"></script>
+<script src="/js/admin/analytics.js"></script>
+</body>
+</html>

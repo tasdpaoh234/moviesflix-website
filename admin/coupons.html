@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coupons — Movies Flix Admin</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body data-page="coupons" data-title="Coupons">
+<div class="admin-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main-area">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="panel">
+        <div class="panel-head">
+          <h3>Coupons</h3>
+          <button class="btn btn-primary" id="addCouponBtn">+ Create Coupon</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Code</th><th>Type</th><th>Value</th><th>Expiry</th><th>Usage</th><th>Status</th><th></th></tr></thead>
+            <tbody id="couponsBody"><tr class="empty-row"><td colspan="7">Loading…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<div class="modal-overlay" id="couponModal">
+  <div class="modal-box">
+    <button class="modal-close" id="closeCouponModal">×</button>
+    <h3 id="couponModalTitle">Create Coupon</h3>
+    <form id="couponForm">
+      <input type="hidden" id="cId">
+      <div class="field"><label>Coupon Code</label><input type="text" id="cCode" required maxlength="20" placeholder="WELCOME10" style="text-transform:uppercase;"></div>
+      <div class="form-grid">
+        <div class="field">
+          <label>Discount Type</label>
+          <select id="cType"><option value="percent">Percentage (%)</option><option value="fixed">Fixed Amount (৳)</option></select>
+        </div>
+        <div class="field"><label>Discount Value</label><input type="number" id="cValue" min="0" required></div>
+      </div>
+      <div class="form-grid">
+        <div class="field"><label>Expiry Date (optional)</label><input type="date" id="cExpiry"></div>
+        <div class="field"><label>Usage Limit (optional)</label><input type="number" id="cUsageLimit" min="1" placeholder="Unlimited"></div>
+      </div>
+      <div class="switch-row"><span>Active</span><label class="switch"><input type="checkbox" id="cActive" checked><span class="track"></span></label></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;margin-top:10px;">Save Coupon</button>
+    </form>
+  </div>
+</div>
+
+<script src="/js/admin/shell.js"></script>
+<script src="/js/admin/common.js"></script>
+<script src="/js/admin/coupons.js"></script>
+</body>
+</html>

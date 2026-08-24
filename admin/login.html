@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login — Movies Flix</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+<div class="auth-wrap">
+  <div class="auth-card">
+    <div class="auth-logo"><img src="/assets/logo.svg" alt="Movies Flix logo"></div>
+    <h2>Admin Login</h2>
+    <p class="auth-sub">Sign in to manage Movies Flix</p>
+    <div class="auth-error" id="loginError"></div>
+    <form id="loginForm">
+      <div class="field">
+        <label for="username">Username</label>
+        <input type="text" id="username" autocomplete="username" required placeholder="Username">
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" autocomplete="current-password" required placeholder="••••••••">
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;margin-top:8px;" id="loginBtn">Log In</button>
+    </form>
+    <a href="/" class="auth-back">← Back to website</a>
+  </div>
+</div>
+<script src="/js/admin/login.js"></script>
+</body>
+</html>

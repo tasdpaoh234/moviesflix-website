@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reviews — Movies Flix Admin</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body data-page="reviews" data-title="Reviews">
+<div class="admin-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main-area">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="panel">
+        <div class="panel-head"><h3>Customer Reviews</h3></div>
+        <div class="tabs" id="reviewTabs">
+          <button class="tab-btn active" data-status="pending">Pending</button>
+          <button class="tab-btn" data-status="approved">Approved</button>
+          <button class="tab-btn" data-status="rejected">Rejected</button>
+          <button class="tab-btn" data-status="all">All</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Name</th><th>Rating</th><th>Review</th><th>Product</th><th>Status</th><th>Published</th><th></th></tr></thead>
+            <tbody id="reviewsBody"><tr class="empty-row"><td colspan="7">Loading…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<div class="modal-overlay" id="editReviewModal">
+  <div class="modal-box">
+    <button class="modal-close" id="closeEditReview">×</button>
+    <h3>Edit Review</h3>
+    <form id="editReviewForm">
+      <input type="hidden" id="erId">
+      <div class="field"><label>Name</label><input type="text" id="erName" maxlength="60" required></div>
+      <div class="field"><label>Rating (1-5)</label><input type="number" id="erRating" min="1" max="5" required></div>
+      <div class="field"><label>Review Text</label><textarea id="erText" rows="4" maxlength="800" required></textarea></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Save Changes</button>
+    </form>
+  </div>
+</div>
+
+<script src="/js/admin/shell.js"></script>
+<script src="/js/admin/common.js"></script>
+<script src="/js/admin/reviews.js"></script>
+</body>
+</html>

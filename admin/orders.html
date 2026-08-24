@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orders — Movies Flix Admin</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="stylesheet" href="/css/admin.css">
+</head>
+<body data-page="orders" data-title="Order Tracking">
+<div class="admin-shell">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main-area">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="panel">
+        <div class="panel-head">
+          <h3>Order Intents</h3>
+          <p style="color:var(--muted-dim);font-size:12.5px;">Recorded whenever a customer clicks Order Now → WhatsApp. Internal tracking only.</p>
+        </div>
+        <div class="tabs" id="statusTabs">
+          <button class="tab-btn active" data-status="all">All</button>
+          <button class="tab-btn" data-status="New">New</button>
+          <button class="tab-btn" data-status="Contacted">Contacted</button>
+          <button class="tab-btn" data-status="Paid">Paid</button>
+          <button class="tab-btn" data-status="Completed">Completed</button>
+          <button class="tab-btn" data-status="Cancelled">Cancelled</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Product</th><th>Validity</th><th>Price</th><th>Coupon</th><th>Status</th><th>When</th><th></th></tr></thead>
+            <tbody id="ordersBody"><tr class="empty-row"><td colspan="7">Loading…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="/js/admin/shell.js"></script>
+<script src="/js/admin/common.js"></script>
+<script src="/js/admin/orders.js"></script>
+</body>
+</html>
